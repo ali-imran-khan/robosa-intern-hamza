@@ -1,17 +1,3 @@
-# Robosa 2D Arduino & Electronics Sandbox
-
-An interactive 2D browser-based Arduino Uno and electronics workbench designed for junior and school learners. Build circuits with **73 interactive components**, program visually or in Arduino C++ inside **RoboBrain**, inspect pins up close with **Part Observer**, and run live electrical + microcontroller simulations directly in the browser.
-
-## Highlights
-
-- **73 Interactive Components across 9 Categories:** Arduino Uno R3, full/half/mini breadboards, passives, switches, 16 input sensors, 11 outputs & displays (LED, RGB LED, Servo, DC Motor, LCD 16×2, 7-Segment, 4-Digit Clock), 6 power sources (9V, AA, Coin Cell, Solar, Potato, Lemon), instruments (Multimeter, Bench Power Supply, Oscilloscope), transistors/relays/regulators/L293D, and 15 digital logic ICs.
-- **Robosa Studio Art & Real Parts Toggle:** Friendly illustrated vector hardware by default, with a one-click **Part Visual Style** toggle in the top-right menu to switch between **Studio Art** and **Real Parts** (`@wokwi/elements`) with pixel-identical pin alignment.
-- **RoboBrain Coding Studio:** Switch smoothly between **`Blocks`** (Blockly Zelos), **`Blocks and Code`** (split view with plain-English C++ line explanations), and **`C++ Code`** (syntax-highlighted CodeMirror 6 editor), plus a live TX/RX **Bot Console** (Serial Monitor).
-- **Student-Friendly Guidance:** Starter Essentials (12 parts) vs. All Parts (73) with typo-tolerant `fuse.js` search, `20px` magnetic wire auto-snap, valid-pin spotlighting, one-click **Auto-Fix Wire**, plain-English AVR-GCC error translation, live animated current-flow dots, and Dual Obsidian Dark / Daylight Light themes.
-- **7 Ready-Made Starter Examples:** Including Arduino Uno circuits (*Button Light Switch*, *Dimmer Dial & Alarm*, *Smart Distance Alarm*) and standalone boardless labs (*Potato Battery LED Lab*, *AND Logic Gate Lab*, *H-Bridge Motor Reverser*).
-
----
-
 ## Prerequisites
 
 - **Node.js** `18+` (LTS recommended) and **npm** `9+`
